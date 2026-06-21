@@ -4,6 +4,7 @@ endif
 include $(QCONFIG)
 
 USEFILE=
+NAME=FreeDRPBB10
 USE_FREERDP?=1
 
 # Extra include path for libfreetype and for target overrides and patches
