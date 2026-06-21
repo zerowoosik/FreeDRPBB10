@@ -1,0 +1,10 @@
+/arm/**/*.o
+/arm/**/FreeDRPBB10
+/x86/**/*.o
+/x86/**/FreeDRPBB10
+/outputs/
+/native/lib/*.so*
+/*.bar
+/*.log
+/*.tmp
+/stage-*/
